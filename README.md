@@ -24,6 +24,14 @@ parser tests with sample responses, so reports from real accounts are welcome.
 
 Turn providers on or off, and choose which appear in the menu bar, in Settings (gear icon or `⌘,`).
 
+## Install
+
+Download the DMG from the [latest release](https://github.com/eav-solution/ai-stats-menubar/releases/latest),
+open it and drag the app to Applications. It is signed and notarized by Apple. Needs macOS 14 or later
+on Apple Silicon; on an Intel Mac, build from source.
+
+To start it at login, add it in System Settings > General > Login Items.
+
 ## Build
 
 Needs macOS 14 or later and a Rust toolchain.
