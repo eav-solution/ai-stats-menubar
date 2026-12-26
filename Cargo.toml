@@ -1,0 +1,17 @@
+[package]
+name = "ai-stats-menubar"
+version = "1.0.0"
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+block2 = "0.6"
+chrono = "0.4.46"
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSFont", "NSFontDescriptor", "NSColor", "NSParagraphStyle", "NSText", "NSAttributedString", "objc2-core-foundation", "NSImage", "NSStringDrawing", "NSStatusBar", "NSStatusItem", "NSButton", "NSControl", "NSView", "NSResponder", "NSGraphics", "block2"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSString", "NSAttributedString", "NSDictionary", "NSArray", "NSGeometry", "NSObject", "NSData"] }
+serde_json = "1.0.157"
+tao = "0.38.0"
+tray-icon = "0.28.0"
+ureq = "3.6.0"
+wry = "0.58.2"

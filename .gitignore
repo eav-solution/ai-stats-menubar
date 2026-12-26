@@ -1,0 +1,9 @@
+/target
+/dist
+*.app/
+.DS_Store
+.claude/
+*.p12
+*.p8
+*.key
+*.cer
