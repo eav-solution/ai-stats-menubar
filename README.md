@@ -6,6 +6,13 @@ A small macOS menu bar app that shows how much of your AI subscription limits yo
 Written in Rust. The menu bar shows the numbers directly; click it for a popover with gauges,
 reset countdowns and a projection of whether the quota lasts until reset.
 
+<p align="center">
+  <img src="docs/menubar.png" width="411" alt="Menu bar showing Claude and ChatGPT usage percentages with time left until reset">
+</p>
+<p align="center">
+  <img src="docs/popover.png" width="426" alt="Popover with 5-hour and weekly gauges, reset countdowns and quota projections for Claude and ChatGPT">
+</p>
+
 ## Providers
 
 | Provider | How it signs in |
